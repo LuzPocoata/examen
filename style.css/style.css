@@ -1,0 +1,88 @@
+.padre{
+    display: grid;
+    grid-gap: 5px;
+    grid-template-columns: 1fr 4fr 2fr;
+    grid-template-rows: 1fr 5fr 1fr;
+    grid-template-areas: "titulo titulo titulo"
+                         "menu carrusel publicidad"
+                         "pie pie pie";
+}
+.titulo{
+    grid-area: titulo;
+}
+.menu{
+    grid-area: menu;
+}
+.carrusel{
+    grid-area: carrusel;
+}
+.publicidad{
+    margin: 0px;
+    grid-area: publicidad;
+}
+.foto{
+    width: 500px;
+    height: auto;
+}
+.pie{
+    background-color: aquamarine;
+    padding: 5px;
+    text-align: center;
+    grid-area: pie;
+}
+.imag{
+    width: 650px;
+    height: 350px;
+}
+.padre2{
+    display: grid;
+    grid-gap: 5px;
+    grid-template-columns: 1.5fr 2fr 2fr;
+    grid-template-rows: 1fr 5fr 1fr;
+    grid-template-areas: "titulo titulo titulo"
+                         "menu nombre publi"
+                         "pie pie pie";
+}
+.titulo2{
+    grid-area: titulo;
+}
+.menu2{
+    grid-area: menu;
+}
+.nombre{
+    grid-area: nombre;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr 1fr 1fr 1fr 1fr;
+    grid-template-areas: ". . . . . ."
+                         ". c1 . . . ."
+                         ". c1 . . . ."
+                         ". c1 . . . ."
+                         ". c1 c2 c2 c2 ."
+                         ". . . . . .";
+}
+.c1{
+    background-color: black;
+    width: 100%;
+    height: 100%;
+    grid-area: c1;
+}
+.c2{
+    background-color: black;
+    width: 100%;
+    height: 100%;
+    grid-area: c2;
+}
+.publi{
+    grid-area: publi;
+}
+.pie{
+    background-color: aquamarine;
+    padding: 5px;
+    text-align: center;
+    grid-area: pie;
+}
+.foto{
+    width: 100px;
+    height: auto;
+}
